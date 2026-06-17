@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simplifying compliance for research analysts — regulatory clarity, streamlined audits, and risk protection.">
+  <title>ComplyAnalyst — Simplifying Compliance For Research Analysts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo" aria-label="ComplyAnalyst home">
+        <span class="navbar__logo-icon" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#4F5DFF"/>
+            <path d="M10 18.5L15.5 24L26 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="navbar__logo-text">ComplyAnalyst</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Main navigation">
+        <div class="navbar__nav-header">
+          <span class="navbar__nav-title">Menu</span>
+          <button class="navbar__nav-close" id="navClose" aria-label="Close menu">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <ul class="navbar__links">
+          <li><a href="#home" class="navbar__link navbar__link--active">Home</a></li>
+          <li><a href="#about" class="navbar__link">About Us</a></li>
+          <li><a href="#services" class="navbar__link">Services</a></li>
+          <li><a href="#pricing" class="navbar__link">Pricing</a></li>
+          <li><a href="#faq" class="navbar__link">FAQ</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary navbar__cta-mobile">Get Started</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary navbar__cta">Get Started</a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+    </div>
+    <div class="navbar__overlay" id="navOverlay" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Simplifying Compliance For Research Analysts</h1>
+          <p class="hero__description">
+            Navigate regulatory requirements with confidence. Our platform helps research analysts stay compliant, reduce filing complexity, and focus on what matters most — delivering insights.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary btn--lg">Get Started Free</a>
+            <a href="#about" class="btn btn--outline btn--lg">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__illustration" role="img" aria-label="Research analyst reviewing compliance dashboard">
+            <svg class="hero__svg" viewBox="0 0 560 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Background shapes -->
+              <rect width="560" height="440" rx="24" fill="#EEF0FF"/>
+              <circle cx="480" cy="60" r="80" fill="#4F5DFF" opacity="0.08"/>
+              <circle cx="60" cy="380" r="60" fill="#4F5DFF" opacity="0.06"/>
+
+              <!-- Desk -->
+              <rect x="80" y="300" width="400" height="12" rx="6" fill="#D1D5DB"/>
+              <rect x="100" y="312" width="8" height="60" rx="2" fill="#9CA3AF"/>
+              <rect x="452" y="312" width="8" height="60" rx="2" fill="#9CA3AF"/>
+
+              <!-- Monitor -->
+              <rect x="200" y="160" width="200" height="140" rx="12" fill="#1A1D2E"/>
+              <rect x="210" y="170" width="180" height="110" rx="6" fill="#F8F9FC"/>
+              <rect x="285" y="300" width="30" height="12" rx="2" fill="#6B7280"/>
+              <rect x="260" y="312" width="80" height="6" rx="3" fill="#9CA3AF"/>
+
+              <!-- Dashboard UI on screen -->
+              <rect x="220" y="182" width="70" height="8" rx="4" fill="#4F5DFF" opacity="0.3"/>
+              <rect x="220" y="198" width="50" height="6" rx="3" fill="#E5E7EB"/>
+              <rect x="220" y="212" width="60" height="6" rx="3" fill="#E5E7EB"/>
+              <rect x="220" y="230" width="75" height="40" rx="6" fill="#EEF0FF"/>
+              <rect x="305" y="230" width="75" height="40" rx="6" fill="#EEF0FF"/>
+              <path d="M228 258l12-10 8 6 16-18 8 22H228z" fill="#4F5DFF" opacity="0.5"/>
+              <rect x="315" y="242" width="8" height="20" rx="2" fill="#4F5DFF" opacity="0.6"/>
+              <rect x="328" y="235" width="8" height="27" rx="2" fill="#4F5DFF" opacity="0.8"/>
+              <rect x="341" y="248" width="8" height="14" rx="2" fill="#4F5DFF" opacity="0.5"/>
+              <rect x="354" y="238" width="8" height="24" rx="2" fill="#4F5DFF"/>
+              <circle cx="360" cy="190" r="14" fill="#4F5DFF" opacity="0.15"/>
+              <path d="M354 190l4 4 8-8" stroke="#4F5DFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Analyst figure -->
+              <circle cx="160" cy="220" r="28" fill="#FCD9BD"/>
+              <path d="M132 248c0-15 12-28 28-28s28 13 28 28" fill="#4F5DFF"/>
+              <rect x="140" y="276" width="40" height="50" rx="8" fill="#4F5DFF"/>
+              <rect x="128" y="280" width="16" height="40" rx="8" fill="#3D4AE0"/>
+              <rect x="176" y="280" width="16" height="40" rx="8" fill="#3D4AE0"/>
+
+              <!-- Floating compliance card -->
+              <rect x="380" y="120" width="140" height="90" rx="14" fill="white" filter="url(#shadow1)"/>
+              <rect x="396" y="136" width="36" height="36" rx="10" fill="#EEF0FF"/>
+              <path d="M406 154l6 6 14-14" stroke="#4F5DFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="442" y="140" width="60" height="8" rx="4" fill="#E5E7EB"/>
+              <rect x="442" y="156" width="45" height="6" rx="3" fill="#E5E7EB"/>
+              <rect x="396" y="178" width="108" height="6" rx="3" fill="#4F5DFF" opacity="0.2"/>
+              <rect x="396" y="190" width="80" height="6" rx="3" fill="#E5E7EB"/>
+
+              <!-- Floating document -->
+              <rect x="40" y="140" width="110" height="130" rx="12" fill="white" filter="url(#shadow1)"/>
+              <rect x="56" y="158" width="60" height="8" rx="4" fill="#4F5DFF" opacity="0.3"/>
+              <rect x="56" y="176" width="78" height="6" rx="3" fill="#E5E7EB"/>
+              <rect x="56" y="190" width="70" height="6" rx="3" fill="#E5E7EB"/>
+              <rect x="56" y="204" width="78" height="6" rx="3" fill="#E5E7EB"/>
+              <rect x="56" y="218" width="55" height="6" rx="3" fill="#E5E7EB"/>
+              <circle cx="120" cy="248" r="14" fill="#22C55E" opacity="0.15"/>
+              <path d="M114 248l4 4 8-8" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Shield badge -->
+              <circle cx="460" cy="340" r="36" fill="white" filter="url(#shadow1)"/>
+              <path d="M460 318s16 6 16 14v10c0 0-8 8-16 12-8-4-16-12-16-12v-10c0-8 16-14 16-14z" fill="#4F5DFF" opacity="0.15"/>
+              <path d="M460 322s12 5 12 11v7c0 0-6 6-12 9-6-3-12-9-12-9v-7c0-6 12-11 12-11z" stroke="#4F5DFF" stroke-width="2" fill="none"/>
+              <path d="M454 340l4 4 8-8" stroke="#4F5DFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <defs>
+                <filter id="shadow1" x="-10%" y="-10%" width="120%" height="130%">
+                  <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1A1D2E" flood-opacity="0.1"/>
+                </filter>
+              </defs>
+            </svg>
+          </div>
+
+          <div class="hero__float-card hero__float-card--rating">
+            <div class="hero__stars" aria-label="4.8 out of 5 stars">
+              <svg class="hero__star" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.47 5.01 5.53.8-4 3.9.94 5.5L10 14.35l-4.94 2.36.94-5.5-4-3.9 5.53-.8L10 1.5z"/></svg>
+              <svg class="hero__star" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.47 5.01 5.53.8-4 3.9.94 5.5L10 14.35l-4.94 2.36.94-5.5-4-3.9 5.53-.8L10 1.5z"/></svg>
+              <svg class="hero__star" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.47 5.01 5.53.8-4 3.9.94 5.5L10 14.35l-4.94 2.36.94-5.5-4-3.9 5.53-.8L10 1.5z"/></svg>
+              <svg class="hero__star" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.47 5.01 5.53.8-4 3.9.94 5.5L10 14.35l-4.94 2.36.94-5.5-4-3.9 5.53-.8L10 1.5z"/></svg>
+              <svg class="hero__star hero__star--partial" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.47 5.01 5.53.8-4 3.9.94 5.5L10 14.35l-4.94 2.36.94-5.5-4-3.9 5.53-.8L10 1.5z"/></svg>
+            </div>
+            <div class="hero__rating-text">
+              <strong>4.8</strong>
+              <span>from 200+ reviews</span>
+            </div>
+          </div>
+
+          <div class="hero__float-card hero__float-card--stat">
+            <span class="hero__stat-number">250+</span>
+            <span class="hero__stat-label">Research Firms Trust Us</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Compliance Matters -->
+    <section class="compliance" id="about">
+      <div class="container">
+        <div class="compliance__header">
+          <h2 class="compliance__title">Why Compliance Matters For Research Analysts</h2>
+          <p class="compliance__description">
+            Research analysts face evolving regulations that demand accuracy and transparency. Staying compliant isn't just about avoiding penalties — it's about building trust with clients and protecting your firm's reputation.
+          </p>
+        </div>
+
+        <div class="compliance__body">
+          <div class="compliance__visual">
+            <div class="compliance__illustration" role="img" aria-label="Compliance workflow for research analysts">
+              <svg class="compliance__svg" viewBox="0 0 480 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="480" height="520" rx="20" fill="#EEF0FF"/>
+                <circle cx="400" cy="80" r="50" fill="#4F5DFF" opacity="0.08"/>
+                <circle cx="70" cy="450" r="40" fill="#4F5DFF" opacity="0.06"/>
+
+                <!-- Central hub -->
+                <circle cx="240" cy="260" r="80" fill="white" filter="url(#cshadow)"/>
+                <circle cx="240" cy="260" r="56" fill="#4F5DFF" opacity="0.1"/>
+                <path d="M240 220v24M240 276v24M200 260h24M256 260h24" stroke="#4F5DFF" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+                <circle cx="240" cy="260" r="28" fill="#4F5DFF"/>
+                <path d="M228 260l8 8 16-16" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- Connection lines -->
+                <line x1="240" y1="180" x2="240" y2="120" stroke="#4F5DFF" stroke-width="2" stroke-dasharray="6 4" opacity="0.3"/>
+                <line x1="320" y1="260" x2="380" y2="260" stroke="#4F5DFF" stroke-width="2" stroke-dasharray="6 4" opacity="0.3"/>
+                <line x1="240" y1="340" x2="240" y2="400" stroke="#4F5DFF" stroke-width="2" stroke-dasharray="6 4" opacity="0.3"/>
+                <line x1="160" y1="260" x2="100" y2="260" stroke="#4F5DFF" stroke-width="2" stroke-dasharray="6 4" opacity="0.3"/>
+
+                <!-- Top node: Regulations -->
+                <rect x="180" y="60" width="120" height="60" rx="14" fill="white" filter="url(#cshadow)"/>
+                <rect x="196" y="76" width="32" height="32" rx="8" fill="#EEF0FF"/>
+                <circle cx="212" cy="92" r="8" stroke="#4F5DFF" stroke-width="2" fill="none"/>
+                <path d="M208 92h8M212 88v8" stroke="#4F5DFF" stroke-width="1.5" stroke-linecap="round"/>
+                <rect x="238" y="80" width="48" height="6" rx="3" fill="#E5E7EB"/>
+                <rect x="238" y="94" width="36" height="5" rx="2.5" fill="#E5E7EB"/>
+
+                <!-- Right node: Filing -->
+                <rect x="380" y="230" width="80" height="60" rx="14" fill="white" filter="url(#cshadow)"/>
+                <rect x="396" y="246" width="28" height="28" rx="6" fill="#EEF0FF"/>
+                <rect x="402" y="252" width="16" height="16" rx="2" stroke="#4F5DFF" stroke-width="1.5" fill="none"/>
+                <rect x="432" y="250" width="16" height="5" rx="2" fill="#E5E7EB"/>
+                <rect x="432" y="262" width="12" height="4" rx="2" fill="#E5E7EB"/>
+
+                <!-- Bottom node: Audit -->
+                <rect x="180" y="400" width="120" height="60" rx="14" fill="white" filter="url(#cshadow)"/>
+                <rect x="196" y="416" width="32" height="32" rx="8" fill="#EEF0FF"/>
+                <path d="M204 428h16M204 434h12M204 440h14" stroke="#4F5DFF" stroke-width="1.5" stroke-linecap="round"/>
+                <rect x="238" y="420" width="48" height="6" rx="3" fill="#E5E7EB"/>
+                <rect x="238" y="434" width="36" height="5" rx="2.5" fill="#E5E7EB"/>
+
+                <!-- Left node: Shield -->
+                <rect x="20" y="230" width="80" height="60" rx="14" fill="white" filter="url(#cshadow)"/>
+                <rect x="36" y="246" width="28" height="28" rx="6" fill="#EEF0FF"/>
+                <path d="M50 252v8c0 0 4 4 8 6 4-2 8-6 8-6v-8" stroke="#4F5DFF" stroke-width="1.5" fill="none"/>
+                <rect x="72" y="250" width="16" height="5" rx="2" fill="#E5E7EB"/>
+                <rect x="72" y="262" width="12" height="4" rx="2" fill="#E5E7EB"/>
+
+                <!-- Analyst at bottom -->
+                <circle cx="240" cy="490" r="16" fill="#FCD9BD"/>
+                <path d="M224 506c0-9 7-16 16-16s16 7 16 16" fill="#4F5DFF"/>
+
+                <defs>
+                  <filter id="cshadow" x="-10%" y="-10%" width="120%" height="130%">
+                    <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1A1D2E" flood-opacity="0.08"/>
+                  </filter>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="compliance__features" id="services">
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 16v-4M12 8h.01"/>
+                </svg>
+              </div>
+              <h3 class="feature-card__title">Regulatory Clarity</h3>
+              <p class="feature-card__text">Get clear, up-to-date guidance on SEC, FINRA, and global regulations tailored for research analysts.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <h3 class="feature-card__title">Reduce Filing Complexity</h3>
+              <p class="feature-card__text">Automate repetitive filing tasks and reduce manual errors with intelligent workflow templates.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4"/>
+                  <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                </svg>
+              </div>
+              <h3 class="feature-card__title">Streamline Audits</h3>
+              <p class="feature-card__text">Maintain audit-ready documentation with centralized records and real-time compliance tracking.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3 class="feature-card__title">Risk Protection</h3>
+              <p class="feature-card__text">Proactively identify compliance gaps and mitigate regulatory risks before they become issues.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
